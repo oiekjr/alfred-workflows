@@ -4,7 +4,7 @@ set -euo pipefail
 umask 077
 
 readonly_system_path="/usr/bin:/bin:/usr/sbin:/sbin"
-node_version="24.19.0"
+node_version="26.15.1"
 export PATH="$readonly_system_path"
 
 script_directory="$(cd -- "$(/usr/bin/dirname -- "${BASH_SOURCE[0]}")" && /bin/pwd -P)"
